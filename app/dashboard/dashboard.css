@@ -1,0 +1,206 @@
+.dashboard-container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--foreground);
+}
+
+.dashboard-subtitle {
+  color: var(--text-muted);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.stat-icon.purple { background: linear-gradient(135deg, #8b5cf6, #7c3aed); box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4); }
+.stat-icon.green { background: linear-gradient(135deg, #10b981, #059669); box-shadow: 0 4px 14px rgba(16, 185, 129, 0.4); }
+.stat-icon.orange { background: linear-gradient(135deg, #f59e0b, #d97706); box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4); }
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--foreground);
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.recent-quizzes h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.quiz-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.quiz-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+}
+
+@media (max-width: 640px) {
+  .quiz-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+.quiz-info h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--foreground);
+}
+
+.quiz-meta {
+  font-size: 0.875rem;
+  display: flex;
+  gap: 8px;
+}
+
+.quiz-actions {
+  display: flex;
+  align-items: center;
+}
+
+.quiz-score {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.score-value {
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.text-success { color: var(--success); }
+.text-warning { color: #f59e0b; }
+.text-error { color: var(--error); }
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+}
+
+/* Enhancements Phase 2 */
+.referral-banner {
+  margin-bottom: 32px;
+  background: rgba(139, 92, 246, 0.05);
+  border: 1px dashed var(--primary);
+  padding: 32px;
+}
+
+.code-display {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.code-text {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--primary);
+  background: var(--background);
+  padding: 8px 24px;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+}
+
+.copy-btn {
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.copy-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--foreground);
+}
+
+.sub-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+  border-radius: 12px;
+}
+
+.sub-banner.standard {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.sub-banner.premium {
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid var(--primary);
+}
+
+.flex-align {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
